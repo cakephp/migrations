@@ -120,12 +120,12 @@ class StatusCommand extends Command
         $all = (bool)$this->args->getOption('all');
         if ($all) {
             if ($this->args->getOption('plugin')) {
-                $this->io->err('<error>The --all option cannot be combined with --plugin.</error>');
+                $this->io->error('The --all option cannot be combined with --plugin.');
 
                 return Command::CODE_ERROR;
             }
             if ($clean) {
-                $this->io->err('<error>The --all option cannot be combined with --cleanup.</error>');
+                $this->io->error('The --all option cannot be combined with --cleanup.');
 
                 return Command::CODE_ERROR;
             }
@@ -364,9 +364,9 @@ class StatusCommand extends Command
             $this->io->helper('table')->output($rows);
         } else {
             $msg = 'There are no available migrations. Try creating one using the <info>create</info> command.';
-            $this->io->err('');
-            $this->io->err($msg);
-            $this->io->err('');
+            $this->io->error('');
+            $this->io->error($msg);
+            $this->io->error('');
         }
     }
 }

@@ -23,6 +23,7 @@ use Cake\Routing\Router;
 use Cake\TestSuite\StringCompareTrait;
 use Cake\TestSuite\TestCase as BaseTestCase;
 use Migrations\Db\Adapter\UnifiedMigrationsTableStorage;
+
 use function Cake\Database\Expression\equals;
 
 abstract class TestCase extends BaseTestCase

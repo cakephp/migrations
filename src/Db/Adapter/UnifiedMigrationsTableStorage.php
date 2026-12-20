@@ -20,6 +20,7 @@ use Exception;
 use InvalidArgumentException;
 use Migrations\Db\Table;
 use Migrations\MigrationInterface;
+
 use function Cake\Database\Expression\equals;
 use function Cake\Database\Expression\in;
 use function Cake\Database\Expression\notEquals;

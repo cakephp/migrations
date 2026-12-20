@@ -25,8 +25,10 @@ use Migrations\Db\Table\Trigger;
 use Migrations\Db\Table\View;
 use PDOException;
 use RuntimeException;
+
 use function Cake\Database\Expression\in;
 use function Cake\Database\Expression\isNotNull;
+
 use const FILTER_VALIDATE_BOOLEAN;
 
 /**

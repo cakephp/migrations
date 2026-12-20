@@ -211,7 +211,7 @@ function getAllProperties(ReflectionClass $class): array
 function inferDefaultValue(ReflectionProperty $property): array
 {
     $type = $property->getType();
-    if ($type === null) {
+    if (!$type instanceof \ReflectionType) {
         return ['ok' => true, 'value' => null];
     }
 

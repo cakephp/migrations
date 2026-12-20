@@ -61,6 +61,7 @@ use Migrations\SeedInterface;
 use Migrations\Util\Util;
 use PDOException;
 use RuntimeException;
+
 use function Cake\Core\deprecationWarning;
 use function Cake\Database\Expression\equals;
 

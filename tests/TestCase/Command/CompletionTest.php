@@ -71,7 +71,7 @@ class CompletionTest extends TestCase
         $this->exec('completion options migrations.migrations mark_migrated');
         $this->assertCount(1, $this->out->messages());
         $output = $this->out->messages()[0];
-        $expected = '--connection -c --exclude -x --help -h --only -o --plugin -p --quiet -q';
+        $expected = '--connection -c --exclude -x --help -h --no-interaction --only -o --plugin -p --quiet -q';
         $expected .= ' --source -s --target -t --verbose -v';
         $outputExplode = explode(' ', trim($output));
         sort($outputExplode);
@@ -92,7 +92,7 @@ class CompletionTest extends TestCase
         $this->exec('completion options migrations.migrations migrate');
         $this->assertCount(1, $this->out->messages());
         $output = $this->out->messages()[0];
-        $expected = '--connection -c --count -k --date -d --dry-run -x --fake --help -h --no-lock --plugin -p';
+        $expected = '--connection -c --count -k --date -d --dry-run -x --fake --help -h --no-interaction --no-lock --plugin -p';
         $expected .= ' --quiet -q --source -s --target -t --verbose -v';
         $outputExplode = explode(' ', trim($output));
         sort($outputExplode);
@@ -113,7 +113,7 @@ class CompletionTest extends TestCase
         $this->exec('completion options migrations.migrations rollback');
         $this->assertCount(1, $this->out->messages());
         $output = $this->out->messages()[0];
-        $expected = '--connection -c --count -k --date -d --dry-run -x --fake --force -f --help -h --no-lock --plugin -p';
+        $expected = '--connection -c --count -k --date -d --dry-run -x --fake --force -f --help -h --no-interaction --no-lock --plugin -p';
         $expected .= ' --quiet -q --source -s --target -t --verbose -v';
         $outputExplode = explode(' ', trim($output));
         sort($outputExplode);
@@ -134,7 +134,7 @@ class CompletionTest extends TestCase
         $this->exec('completion options migrations.migrations status');
         $this->assertCount(1, $this->out->messages());
         $output = $this->out->messages()[0];
-        $expected = '--all --cleanup --connection -c --format -f --help -h --plugin -p --quiet -q --source -s --verbose -v';
+        $expected = '--all --cleanup --connection -c --format -f --help -h --no-interaction --plugin -p --quiet -q --source -s --verbose -v';
         $outputExplode = explode(' ', trim($output));
         sort($outputExplode);
         $expectedExplode = explode(' ', $expected);

@@ -24,6 +24,7 @@ use Migrations\Db\Adapter\UnifiedMigrationsTableStorage;
 use Migrations\TestSuite\Migrator;
 use PHPUnit\Framework\Attributes\Depends;
 use RuntimeException;
+
 use function Cake\Database\Expression\equals;
 
 class MigratorTest extends TestCase

@@ -26,6 +26,7 @@ use Migrations\Db\Table\TableMetadata;
 use Migrations\Db\Table\Trigger;
 use Migrations\Db\Table\View;
 use RuntimeException;
+
 use function Cake\Database\Expression\comparison;
 use function Cake\Database\Expression\notEquals;
 

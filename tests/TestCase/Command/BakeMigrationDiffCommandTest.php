@@ -29,6 +29,7 @@ use Migrations\Db\Adapter\UnifiedMigrationsTableStorage;
 use Migrations\Migrations;
 use Migrations\Test\TestCase\TestCase;
 use Migrations\Util\UtilTrait;
+
 use function Cake\Core\env;
 
 /**

@@ -14,6 +14,7 @@ use Migrations\Db\Adapter\AdapterInterface;
 use Migrations\Db\Table;
 use Migrations\Migration\ManagerFactory;
 use RuntimeException;
+
 use function Cake\Core\pluginSplit;
 
 /**

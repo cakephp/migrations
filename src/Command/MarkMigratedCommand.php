@@ -124,8 +124,8 @@ class MarkMigratedCommand extends Command
         $config = $manager->getConfig();
         $path = $config->getMigrationPath();
         if ($this->invalidOnlyOrExclude()) {
-            $this->io->err(
-                '<error>You should use `--exclude` OR `--only` (not both) along with a `--target` !</error>',
+            $this->io->error(
+                'You should use `--exclude` OR `--only` (not both) along with a `--target` !',
             );
 
             return self::CODE_ERROR;
@@ -133,7 +133,7 @@ class MarkMigratedCommand extends Command
         try {
             $versions = $manager->getVersionsToMark($this->args);
         } catch (InvalidArgumentException $e) {
-            $this->io->err(sprintf('<error>%s</error>', $e->getMessage()));
+            $this->io->error($e->getMessage());
 
             return self::CODE_ERROR;
         }

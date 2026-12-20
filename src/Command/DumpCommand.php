@@ -146,7 +146,7 @@ class DumpCommand extends Command
 
             return self::CODE_SUCCESS;
         }
-        $this->io->err(sprintf('<error>An error occurred while writing dump file `%s`</error>', $filePath));
+        $this->io->error(sprintf('An error occurred while writing dump file `%s`', $filePath));
 
         return self::CODE_ERROR;
     }

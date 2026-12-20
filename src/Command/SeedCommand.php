@@ -177,7 +177,7 @@ class SeedCommand extends Command
             try {
                 $availableSeeds = $manager->getSeeds();
             } catch (Throwable $e) {
-                $this->io->err('<error>Failed to load seeds: ' . $e->getMessage() . '</error>');
+                $this->io->error('Failed to load seeds: ' . $e->getMessage());
                 $this->io->verbose($e->getTraceAsString());
 
                 return static::CODE_ERROR;

@@ -7,9 +7,6 @@
     <PossiblyUnusedReturnValue>
       <code><![CDATA[int|null]]></code>
     </PossiblyUnusedReturnValue>
-    <UnnecessaryVarAnnotation>
-      <code><![CDATA[array]]></code>
-    </UnnecessaryVarAnnotation>
     <UnusedVariable>
       <code><![CDATA[$inputArgs]]></code>
     </UnusedVariable>
@@ -22,7 +19,7 @@
   </file>
   <file src="src/Command/BakeSimpleMigrationCommand.php">
     <PossiblyInvalidOperand>
-      <code><![CDATA[$args->getOption('source')]]></code>
+      <code><![CDATA[$this->args->getOption('source')]]></code>
     </PossiblyInvalidOperand>
   </file>
   <file src="src/Command/EntryCommand.php">
@@ -32,32 +29,32 @@
   </file>
   <file src="src/Command/MigrateCommand.php">
     <PossiblyInvalidOperand>
-      <code><![CDATA[$args->getOption('connection')]]></code>
+      <code><![CDATA[$this->args->getOption('connection')]]></code>
     </PossiblyInvalidOperand>
   </file>
   <file src="src/Command/ResetCommand.php">
     <PossiblyInvalidOperand>
-      <code><![CDATA[$args->getOption('connection')]]></code>
+      <code><![CDATA[$this->args->getOption('connection')]]></code>
     </PossiblyInvalidOperand>
   </file>
   <file src="src/Command/RollbackCommand.php">
     <PossiblyInvalidOperand>
-      <code><![CDATA[$args->getOption('connection')]]></code>
+      <code><![CDATA[$this->args->getOption('connection')]]></code>
     </PossiblyInvalidOperand>
   </file>
   <file src="src/Command/SeedCommand.php">
     <PossiblyInvalidOperand>
-      <code><![CDATA[$args->getOption('connection')]]></code>
+      <code><![CDATA[$this->args->getOption('connection')]]></code>
     </PossiblyInvalidOperand>
   </file>
   <file src="src/Command/SeedResetCommand.php">
     <PossiblyInvalidOperand>
-      <code><![CDATA[$args->getOption('connection')]]></code>
+      <code><![CDATA[$this->args->getOption('connection')]]></code>
     </PossiblyInvalidOperand>
   </file>
   <file src="src/Command/SeedStatusCommand.php">
     <PossiblyInvalidOperand>
-      <code><![CDATA[$args->getOption('connection')]]></code>
+      <code><![CDATA[$this->args->getOption('connection')]]></code>
     </PossiblyInvalidOperand>
   </file>
   <file src="src/Command/SeedsEntryCommand.php">
@@ -67,7 +64,7 @@
   </file>
   <file src="src/Command/StatusCommand.php">
     <PossiblyInvalidOperand>
-      <code><![CDATA[$args->getOption('source')]]></code>
+      <code><![CDATA[$this->args->getOption('source')]]></code>
     </PossiblyInvalidOperand>
   </file>
   <file src="src/Config/ConfigInterface.php">

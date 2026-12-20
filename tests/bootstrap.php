@@ -22,6 +22,7 @@ use Cake\Routing\Router;
 use Cake\TestSuite\Fixture\SchemaLoader;
 use Migrations\MigrationsPlugin;
 use Migrator\MigratorPlugin;
+
 use function Cake\Core\env;
 
 $findRoot = function ($root): string {

@@ -8,6 +8,7 @@ use Cake\Datasource\ConnectionManager;
 use Exception;
 use Migrations\Db\Adapter\UnifiedMigrationsTableStorage;
 use Migrations\Test\TestCase\TestCase;
+
 use function Cake\Database\Expression\equals;
 
 /**

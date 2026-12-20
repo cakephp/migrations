@@ -75,7 +75,7 @@ class EntryCommand extends Command implements CommandCollectionAwareInterface
                 $parser->argumentNames(),
             );
         } catch (ConsoleException $e) {
-            $this->io->err('Error: ' . $e->getMessage());
+            $this->io->error('Error: ' . $e->getMessage());
 
             return static::CODE_ERROR;
         }
@@ -107,14 +107,14 @@ class EntryCommand extends Command implements CommandCollectionAwareInterface
     {
         if ($this->args->hasArgumentAt(0)) {
             $name = $this->args->getArgumentAt(0);
-            $this->io->err(
-                sprintf('<error>Could not find migrations command named `%s`.', $name)
-                . ' Run `migrations --help` to get a list of commands.</error>',
+            $this->io->error(
+                sprintf('Could not find migrations command named `%s`.', $name)
+                . ' Run `migrations --help` to get a list of commands.',
             );
 
             return static::CODE_ERROR;
         }
-        $this->io->err('<warning>No command provided. Run `migrations --help` to get a list of commands.</warning>');
+        $this->io->warning('No command provided. Run `migrations --help` to get a list of commands.');
 
         return static::CODE_ERROR;
     }

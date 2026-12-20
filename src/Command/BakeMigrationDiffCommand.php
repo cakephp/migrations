@@ -37,6 +37,7 @@ use Migrations\Util\TableFinder;
 use Migrations\Util\UtilTrait;
 use ReflectionException;
 use ReflectionProperty;
+
 use function Cake\Database\Expression\equals;
 
 /**
@@ -715,7 +716,7 @@ class BakeMigrationDiffCommand extends BakeSimpleMigrationCommand
                 if (!$propReflection->isInitialized($column)) {
                     $propReflection->setValue($column, null);
                 }
-            } catch (Error | ReflectionException) {
+            } catch (Error|ReflectionException) {
                 // Property doesn't exist or can't be accessed, skip it
             }
         }

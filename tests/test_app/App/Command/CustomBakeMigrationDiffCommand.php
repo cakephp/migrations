@@ -6,6 +6,7 @@ namespace TestApp\Command;
 use Cake\Console\ConsoleOptionParser;
 use Cake\Core\Plugin;
 use Migrations\Command\BakeMigrationDiffCommand;
+
 use function Cake\Core\env;
 
 class CustomBakeMigrationDiffCommand extends BakeMigrationDiffCommand

@@ -118,13 +118,13 @@ abstract class BakeSimpleMigrationCommand extends SimpleBakeCommand
     public function execute(): ?int
     {
         if (!Plugin::isLoaded('Bake')) {
-            $this->io->err('Bake plugin is not loaded. Please load it first to generate a migration.');
+            $this->io->error('Bake plugin is not loaded. Please load it first to generate a migration.');
             $this->abort();
         }
         $this->extractCommonProperties($this->args);
         $name = $this->args->getArgumentAt(0);
         if (!$name) {
-            $this->io->err('You must provide a name to bake a ' . $this->name());
+            $this->io->error('You must provide a name to bake a ' . $this->name());
             $this->abort();
         }
         $name = $this->getNameWithoutPrefix($name);
@@ -162,7 +162,7 @@ abstract class BakeSimpleMigrationCommand extends SimpleBakeCommand
                 if (unlink($migration)) {
                     $this->io->success(sprintf('Deleted `%s`', $migration));
                 } else {
-                    $this->io->err(sprintf('An error occurred while deleting `%s`', $migration));
+                    $this->io->error(sprintf('An error occurred while deleting `%s`', $migration));
                 }
             }
         }
