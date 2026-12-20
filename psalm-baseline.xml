@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files psalm-version="7.45.2@50371b8af98feded6fade1a1be5d6f9e7f89db8c">
+  <file src="src/Command/BakeMigrationDiffCommand.php">
+    <PossiblyInvalidOperand>
+      <code><![CDATA[$connectionName]]></code>
+    </PossiblyInvalidOperand>
+    <PossiblyUnusedReturnValue>
+      <code><![CDATA[int|null]]></code>
+    </PossiblyUnusedReturnValue>
+    <UnnecessaryVarAnnotation>
+      <code><![CDATA[array]]></code>
+    </UnnecessaryVarAnnotation>
+    <UnusedVariable>
+      <code><![CDATA[$inputArgs]]></code>
+    </UnusedVariable>
+  </file>
+  <file src="src/Command/BakeMigrationSnapshotCommand.php">
+    <PossiblyUnusedParam>
+      <code><![CDATA[$pluginName]]></code>
+      <code><![CDATA[$tableName]]></code>
+    </PossiblyUnusedParam>
+  </file>
+  <file src="src/Command/BakeSimpleMigrationCommand.php">
+    <PossiblyInvalidOperand>
+      <code><![CDATA[$args->getOption('source')]]></code>
+    </PossiblyInvalidOperand>
+  </file>
+  <file src="src/Command/EntryCommand.php">
+    <PossiblyNullArgument>
+      <code><![CDATA[$name]]></code>
+    </PossiblyNullArgument>
+  </file>
+  <file src="src/Command/MigrateCommand.php">
+    <PossiblyInvalidOperand>
+      <code><![CDATA[$args->getOption('connection')]]></code>
+    </PossiblyInvalidOperand>
+  </file>
+  <file src="src/Command/ResetCommand.php">
+    <PossiblyInvalidOperand>
+      <code><![CDATA[$args->getOption('connection')]]></code>
+    </PossiblyInvalidOperand>
+  </file>
+  <file src="src/Command/RollbackCommand.php">
+    <PossiblyInvalidOperand>
+      <code><![CDATA[$args->getOption('connection')]]></code>
+    </PossiblyInvalidOperand>
+  </file>
+  <file src="src/Command/SeedCommand.php">
+    <PossiblyInvalidOperand>
+      <code><![CDATA[$args->getOption('connection')]]></code>
+    </PossiblyInvalidOperand>
+  </file>
+  <file src="src/Command/SeedResetCommand.php">
+    <PossiblyInvalidOperand>
+      <code><![CDATA[$args->getOption('connection')]]></code>
+    </PossiblyInvalidOperand>
+  </file>
+  <file src="src/Command/SeedStatusCommand.php">
+    <PossiblyInvalidOperand>
+      <code><![CDATA[$args->getOption('connection')]]></code>
+    </PossiblyInvalidOperand>
+  </file>
+  <file src="src/Command/SeedsEntryCommand.php">
+    <PossiblyNullArgument>
+      <code><![CDATA[$name]]></code>
+    </PossiblyNullArgument>
+  </file>
+  <file src="src/Command/StatusCommand.php">
+    <PossiblyInvalidOperand>
+      <code><![CDATA[$args->getOption('source')]]></code>
+    </PossiblyInvalidOperand>
+  </file>
+  <file src="src/Config/ConfigInterface.php">
+    <MissingTemplateParam>
+      <code><![CDATA[ArrayAccess]]></code>
+    </MissingTemplateParam>
+  </file>
+  <file src="src/Db/Adapter/AbstractAdapter.php">
+    <PossiblyUnusedReturnValue>
+      <code><![CDATA[int]]></code>
+    </PossiblyUnusedReturnValue>
+    <RedundantPropertyInitializationCheck>
+      <code><![CDATA[$this->io]]></code>
+      <code><![CDATA[null]]></code>
+    </RedundantPropertyInitializationCheck>
+    <UnnecessaryVarAnnotation>
+      <code><![CDATA[\Migrations\Db\Action\AddCheckConstraint]]></code>
+      <code><![CDATA[\Migrations\Db\Action\AddColumn]]></code>
+      <code><![CDATA[\Migrations\Db\Action\AddForeignKey]]></code>
+      <code><![CDATA[\Migrations\Db\Action\AddIndex]]></code>
+      <code><![CDATA[\Migrations\Db\Action\AddPartition]]></code>
+      <code><![CDATA[\Migrations\Db\Action\ChangeColumn]]></code>
+      <code><![CDATA[\Migrations\Db\Action\ChangeComment]]></code>
+      <code><![CDATA[\Migrations\Db\Action\ChangePrimaryKey]]></code>
+      <code><![CDATA[\Migrations\Db\Action\CreateTrigger]]></code>
+      <code><![CDATA[\Migrations\Db\Action\CreateView]]></code>
+      <code><![CDATA[\Migrations\Db\Action\DropCheckConstraint]]></code>
+      <code><![CDATA[\Migrations\Db\Action\DropForeignKey]]></code>
+      <code><![CDATA[\Migrations\Db\Action\DropForeignKey]]></code>
+      <code><![CDATA[\Migrations\Db\Action\DropIndex]]></code>
+      <code><![CDATA[\Migrations\Db\Action\DropIndex]]></code>
+      <code><![CDATA[\Migrations\Db\Action\DropPartition]]></code>
+      <code><![CDATA[\Migrations\Db\Action\DropTrigger]]></code>
+      <code><![CDATA[\Migrations\Db\Action\DropView]]></code>
+      <code><![CDATA[\Migrations\Db\Action\RemoveColumn]]></code>
+      <code><![CDATA[\Migrations\Db\Action\RenameColumn]]></code>
+      <code><![CDATA[\Migrations\Db\Action\RenameTable]]></code>
+      <code><![CDATA[\Migrations\Db\Action\SetPartitioning]]></code>
+    </UnnecessaryVarAnnotation>
+  </file>
+  <file src="src/Db/Adapter/AdapterFactory.php">
+    <InvalidPropertyAssignmentValue>
+      <code><![CDATA[$this->adapters]]></code>
+    </InvalidPropertyAssignmentValue>
+  </file>
+  <file src="src/Db/Adapter/MysqlAdapter.php">
+    <InvalidArgument>
+      <code><![CDATA[$events]]></code>
+    </InvalidArgument>
+    <InvalidOperand>
+      <code><![CDATA[$index->getLimit()]]></code>
+    </InvalidOperand>
+    <PossiblyFalseArgument>
+      <code><![CDATA[json_encode($newColumns)]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyNullArgument>
+      <code><![CDATA[$column->getComment()]]></code>
+      <code><![CDATA[$definition->getComment()]]></code>
+      <code><![CDATA[$index->getAlgorithm()]]></code>
+      <code><![CDATA[$index->getLock()]]></code>
+      <code><![CDATA[$partition->getComment()]]></code>
+    </PossiblyNullArgument>
+    <RedundantCast>
+      <code><![CDATA[(string)$column->getName()]]></code>
+    </RedundantCast>
+    <RedundantCondition>
+      <code><![CDATA[is_array($newColumns)]]></code>
+    </RedundantCondition>
+  </file>
+  <file src="src/Db/Adapter/PostgresAdapter.php">
+    <InvalidArgument>
+      <code><![CDATA[$events]]></code>
+    </InvalidArgument>
+    <PossiblyFalseArgument>
+      <code><![CDATA[$current]]></code>
+      <code><![CDATA[$index]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyNullArgument>
+      <code><![CDATA[$definition->getTablespace()]]></code>
+      <code><![CDATA[$partition->getTablespace()]]></code>
+    </PossiblyNullArgument>
+  </file>
+  <file src="src/Db/Adapter/RecordingAdapter.php">
+    <UnnecessaryVarAnnotation>
+      <code><![CDATA[\Migrations\Db\Action\AddColumn]]></code>
+      <code><![CDATA[\Migrations\Db\Action\AddForeignKey]]></code>
+      <code><![CDATA[\Migrations\Db\Action\AddIndex]]></code>
+      <code><![CDATA[\Migrations\Db\Action\CreateTable]]></code>
+      <code><![CDATA[\Migrations\Db\Action\RenameColumn]]></code>
+      <code><![CDATA[\Migrations\Db\Action\RenameTable]]></code>
+    </UnnecessaryVarAnnotation>
+  </file>
+  <file src="src/Db/Adapter/SqliteAdapter.php">
+    <InvalidArgument>
+      <code><![CDATA[$events]]></code>
+    </InvalidArgument>
+    <PossiblyFalseArgument>
+      <code><![CDATA[json_encode($newColumns)]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyInvalidCast>
+      <code><![CDATA[preg_replace($tableNamePattern, sprintf('$1 `%s` $3', $tableName), $sql, 1)]]></code>
+    </PossiblyInvalidCast>
+    <PossiblyNullArgument>
+      <code><![CDATA[$createSQL]]></code>
+      <code><![CDATA[$sql]]></code>
+    </PossiblyNullArgument>
+    <PossiblyUnusedReturnValue>
+      <code><![CDATA[\Migrations\Db\AlterInstructions]]></code>
+      <code><![CDATA[\Migrations\Db\AlterInstructions]]></code>
+    </PossiblyUnusedReturnValue>
+    <RedundantCast>
+      <code><![CDATA[(string)$finalColumnName]]></code>
+    </RedundantCast>
+  </file>
+  <file src="src/Db/Adapter/SqlserverAdapter.php">
+    <InvalidArgument>
+      <code><![CDATA[$events]]></code>
+    </InvalidArgument>
+    <LessSpecificImplementedReturnType>
+      <code><![CDATA[\Migrations\Db\Adapter\AdapterInterface]]></code>
+    </LessSpecificImplementedReturnType>
+    <RedundantCondition>
+      <code><![CDATA[is_array($newColumns)]]></code>
+    </RedundantCondition>
+  </file>
+  <file src="src/Db/Adapter/WrapperInterface.php">
+    <PossiblyUnusedReturnValue>
+      <code><![CDATA[\Migrations\Db\Adapter\AdapterInterface]]></code>
+    </PossiblyUnusedReturnValue>
+  </file>
+  <file src="src/Db/AlterInstructions.php">
+    <PossiblyNullArgument>
+      <code><![CDATA[$other->getAlgorithm()]]></code>
+      <code><![CDATA[$other->getLock()]]></code>
+    </PossiblyNullArgument>
+  </file>
+  <file src="src/Db/Table.php">
+    <RedundantCondition>
+      <code><![CDATA[(!isset($options['id']) || $options['id'] === false) && (isset($this->primaryKey) && !in_array($this->primaryKey, ['', '0', []], true))]]></code>
+    </RedundantCondition>
+    <RedundantPropertyInitializationCheck>
+      <code><![CDATA[isset($this->primaryKey)]]></code>
+    </RedundantPropertyInitializationCheck>
+    <UnusedClosureParam>
+      <code><![CDATA[$key]]></code>
+    </UnusedClosureParam>
+  </file>
+  <file src="src/Db/Table/Column.php">
+    <LessSpecificImplementedReturnType>
+      <code><![CDATA[array]]></code>
+    </LessSpecificImplementedReturnType>
+  </file>
+  <file src="src/Db/Table/ForeignKey.php">
+    <ParamNameMismatch>
+      <code><![CDATA[$action]]></code>
+    </ParamNameMismatch>
+  </file>
+  <file src="src/Migration/Environment.php">
+    <RedundantPropertyInitializationCheck>
+      <code><![CDATA[isset($this->adapter)]]></code>
+    </RedundantPropertyInitializationCheck>
+  </file>
+  <file src="src/Migration/Manager.php">
+    <PossiblyUnusedReturnValue>
+      <code><![CDATA[bool]]></code>
+    </PossiblyUnusedReturnValue>
+    <RedundantPropertyInitializationCheck>
+      <code><![CDATA[isset($this->container)]]></code>
+      <code><![CDATA[new $class()]]></code>
+    </RedundantPropertyInitializationCheck>
+    <UnnecessaryVarAnnotation>
+      <code><![CDATA[\Migrations\MigrationInterface]]></code>
+      <code><![CDATA[\Migrations\SeedInterface]]></code>
+    </UnnecessaryVarAnnotation>
+    <UnusedVariable>
+      <code><![CDATA[$index]]></code>
+    </UnusedVariable>
+  </file>
+  <file src="src/TestSuite/Migrator.php">
+    <PossiblyFalseOperand>
+      <code><![CDATA[json_encode($migrationSet)]]></code>
+    </PossiblyFalseOperand>
+  </file>
+  <file src="src/Util/ColumnParser.php">
+    <ArgumentTypeCoercion>
+      <code><![CDATA[$this->regexpParseColumn]]></code>
+      <code><![CDATA[$this->regexpParseColumn]]></code>
+      <code><![CDATA[$this->regexpParseColumn]]></code>
+      <code><![CDATA[$this->regexpParseColumn]]></code>
+      <code><![CDATA[$this->regexpParseColumn]]></code>
+      <code><![CDATA[$this->regexpParseField]]></code>
+    </ArgumentTypeCoercion>
+    <PossiblyInvalidArgument>
+      <code><![CDATA[$type]]></code>
+    </PossiblyInvalidArgument>
+    <PossiblyUnusedParam>
+      <code><![CDATA[$columnType]]></code>
+    </PossiblyUnusedParam>
+  </file>
+  <file src="src/View/Helper/MigrationHelper.php">
+    <MissingTemplateParam>
+      <code><![CDATA[MigrationHelper]]></code>
+    </MissingTemplateParam>
+    <UnnecessaryVarAnnotation>
+      <code><![CDATA[array]]></code>
+    </UnnecessaryVarAnnotation>
+  </file>
+</files>
