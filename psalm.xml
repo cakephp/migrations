@@ -13,6 +13,8 @@
         <directory name="src" />
         <ignoreFiles>
             <directory name="vendor" />
+            <!-- rector/rector is only installed on demand, see phpstan.neon -->
+            <directory name="src/Rector" />
         </ignoreFiles>
     </projectFiles>
 
