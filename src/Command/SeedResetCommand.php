@@ -59,6 +59,7 @@ class SeedResetCommand extends Command
             '<info>seeds reset --seed Users,Posts</info>',
             '<info>seeds reset --plugin Demo</info>',
             '<info>seeds reset -c secondary</info>',
+            '<info>seeds reset --yes</info>',
         ])->addOption('seed', [
             'help' => 'Comma-separated list of specific seeds to reset. Resets all seeds if not specified.',
         ])->addOption('plugin', [
@@ -75,6 +76,10 @@ class SeedResetCommand extends Command
         ])->addOption('dry-run', [
             'short' => 'd',
             'help' => 'Show what would be reset without actually doing it',
+            'boolean' => true,
+        ])->addOption('yes', [
+            'short' => 'y',
+            'help' => 'Skip the confirmation prompt and continue',
             'boolean' => true,
         ]);
 
@@ -134,7 +139,12 @@ class SeedResetCommand extends Command
             $this->io->out('  - ' . Util::getSeedDisplayName($seed->getName()));
         }
         $this->io->out('');
-        if (!$config->isDryRun()) {
+        if (!$config->isDryRun() && !$this->args->getOption('yes') && $this->args->getOption('quiet')) {
+            $this->io->error('Refusing to reset seeds without confirmation in non-interactive mode. Pass --yes to continue.');
+
+            return static::CODE_ERROR;
+        }
+        if (!$config->isDryRun() && !$this->args->getOption('yes')) {
             $continue = $this->io->askChoice('Do you want to continue?', ['y', 'n'], 'n');
             if ($continue !== 'y') {
                 $this->io->warning('Reset operation aborted.');

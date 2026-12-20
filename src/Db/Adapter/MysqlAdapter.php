@@ -441,14 +441,12 @@ class MysqlAdapter extends AbstractAdapter
                     break;
                 }
             }
-            if ($data['length'] === null) {
-                $data['length'] = match ($data['type']) {
-                    self::PHINX_TYPE_TINYBLOB => TableSchema::LENGTH_TINY,
-                    self::PHINX_TYPE_MEDIUMBLOB => TableSchema::LENGTH_MEDIUM,
-                    self::PHINX_TYPE_LONGBLOB => TableSchema::LENGTH_LONG,
-                    default => null,
-                };
-            }
+            $data['length'] ??= match ($data['type']) {
+                self::PHINX_TYPE_TINYBLOB => TableSchema::LENGTH_TINY,
+                self::PHINX_TYPE_MEDIUMBLOB => TableSchema::LENGTH_MEDIUM,
+                self::PHINX_TYPE_LONGBLOB => TableSchema::LENGTH_LONG,
+                default => null,
+            };
             $data['type'] = $data['length'] !== null
                 && !in_array($data['length'], TableSchema::$columnLengths, true)
                 && empty($data['fixed'])

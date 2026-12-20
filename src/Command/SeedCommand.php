@@ -64,6 +64,7 @@ class SeedCommand extends Command
             '<info>seeds run Users,Posts</info>',
             '<info>seeds run --plugin Demo</info>',
             '<info>seeds run --connection secondary</info>',
+            '<info>seeds run --yes</info>',
             '',
             'Runs all seeds if no seed names are specified. When running all seeds',
             'in an interactive terminal, a confirmation prompt is shown.',
@@ -96,6 +97,11 @@ class SeedCommand extends Command
             ->addOption('force', [
                 'short' => 'f',
                 'help' => 'Force re-running seeds that have already been executed',
+                'boolean' => true,
+            ])
+            ->addOption('yes', [
+                'short' => 'y',
+                'help' => 'Skip the confirmation prompt and continue',
                 'boolean' => true,
             ])
             ->addOption('fake', [
@@ -217,12 +223,13 @@ class SeedCommand extends Command
                 }
                 $this->io->out('');
 
-                // Ask for confirmation
-                $continue = $this->io->askChoice('Do you want to continue?', ['y', 'n'], 'n');
-                if ($continue !== 'y') {
-                    $this->io->warning('Seed operation aborted.');
+                if (!$this->args->getOption('yes')) {
+                    $continue = $this->io->askChoice('Do you want to continue?', ['y', 'n'], 'n');
+                    if ($continue !== 'y') {
+                        $this->io->warning('Seed operation aborted.');
 
-                    return self::CODE_SUCCESS;
+                        return self::CODE_SUCCESS;
+                    }
                 }
             }
 

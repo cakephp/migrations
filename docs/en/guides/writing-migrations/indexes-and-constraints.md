@@ -301,8 +301,7 @@ class MyNewMigration extends BaseMigration
     {
         $this->table('articles')
             ->addForeignKey(
-                $this->foreignKey()
-                    ->setColumns('user_id')
+                $this->foreignKey('user_id')
                     ->setReferencedTable('users')
                     ->setReferencedColumns('user_id')
                     ->setDelete(ForeignKey::CASCADE)
