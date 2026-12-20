@@ -43,3 +43,5 @@ phpunit.xml.dist export-ignore
 phpcs.xml.dist export-ignore
 phpstan.neon export-ignore
 .github export-ignore
+psalm.xml export-ignore
+psalm-baseline.xml export-ignore
